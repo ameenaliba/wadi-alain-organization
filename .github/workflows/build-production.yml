@@ -30,7 +30,7 @@ jobs:
         run: npm run build
         env:
           VITE_API_BASE_URL: https://api.wadialain.org/api/v1
-          VITE_SHARE_BASE_URL: https://api.wadialain.org
+          VITE_SHARE_BASE_URL: https://archive.wadialain.org
 
       - name: Add IIS config
         run: |
